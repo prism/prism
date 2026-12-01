@@ -37,7 +37,7 @@ public class CommandScheduleConfiguration {
     @Comment(
         """
         Configure the execution time(s) of this command using cron syntax.
-        Here is a good crontab generator: https://www.freeformatter.com/cron-expression-generator-quartz.html
+        Here is a good crontab generator: https://singhajit.com/tools/quartz-scheduler/
         Times are always based on the timezone of the machine the server is running on.
         The below example will run every day at midnight."""
     )
